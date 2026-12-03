@@ -1,0 +1,12 @@
+NEXORA — PUBLICAÇÃO NO CLOUDFLARE WORKERS
+
+Extraia o ZIP e envie seu conteúdo ao repositório 20guix09/nexora.
+O arquivo wrangler.jsonc deve ficar na raiz do repositório.
+Mantenha index.html dentro da pasta public.
+
+Na configuração do Cloudflare
+- Root directory deve ser /
+- Build command pode ficar vazio
+- Deploy command deve ser npx wrangler deploy
+
+Depois do commit, acompanhe a nova publicação na aba Deployments.
